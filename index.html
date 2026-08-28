@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIERRO — Equipamiento de Gimnasio Profesional</title>
+  <meta name="description" content="Equipamiento de gimnasio profesional: mancuernas, racks, barras olímpicas y máquinas. Envío a todo el país.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo">HIERRO<span class="nav__logo-dot">.</span></a>
+      <nav class="nav__links">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#numeros">Nosotros</a>
+        <a href="#cotizar">Cotizar</a>
+      </nav>
+      <a href="#cotizar" class="btn btn--nav">Pedir cotización</a>
+      <button class="nav__burger" id="burger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow">Equipamiento profesional · Envíos a todo el país</p>
+        <h1 class="hero__title">
+          NO ES <span class="stroke">FIERRO</span>.<br>
+          ES <span class="accent">PROGRESO</span>.
+        </h1>
+        <p class="hero__sub">
+          Vendemos el equipo con el que se construyen los gimnasios en serio:
+          mancuernas, racks, barras olímpicas y máquinas, listos para tu box,
+          tu gimnasio o tu garage.
+        </p>
+        <div class="hero__cta">
+          <a href="#catalogo" class="btn btn--primary">Ver catálogo</a>
+          <a href="#cotizar" class="btn btn--ghost">Solicitar cotización</a>
+        </div>
+        <div class="hero__trust">
+          <div class="trust__item"><strong>+180</strong><span>gimnasios equipados</span></div>
+          <div class="trust__item"><strong>+12&nbsp;t</strong><span>de hierro entregado</span></div>
+          <div class="trust__item"><strong>24</strong><span>meses de garantía</span></div>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <svg class="barbell" viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg">
+          <!-- barra -->
+          <rect x="60" y="150" width="520" height="16" rx="4" fill="#3a3a40"/>
+          <rect x="60" y="150" width="520" height="4" rx="2" fill="#57575f"/>
+
+          <!-- lado izquierdo: pila de discos animados -->
+          <g class="plate-stack plate-stack--left">
+            <rect class="plate plate--1" x="88"  y="90"  width="14" height="138" rx="6" fill="#ff4d1c"/>
+            <rect class="plate plate--2" x="106" y="105" width="12" height="108" rx="6" fill="#6b6f76"/>
+            <rect class="plate plate--3" x="122" y="118" width="10" height="84"  rx="6" fill="#ffcf2b"/>
+            <rect class="plate plate--4" x="136" y="128" width="9"  height="64"  rx="6" fill="#6b6f76"/>
+          </g>
+
+          <!-- lado derecho: pila de discos animados -->
+          <g class="plate-stack plate-stack--right">
+            <rect class="plate plate--1" x="538" y="90"  width="14" height="138" rx="6" fill="#ff4d1c"/>
+            <rect class="plate plate--2" x="522" y="105" width="12" height="108" rx="6" fill="#6b6f76"/>
+            <rect class="plate plate--3" x="508" y="118" width="10" height="84"  rx="6" fill="#ffcf2b"/>
+            <rect class="plate plate--4" x="495" y="128" width="9"  height="64"  rx="6" fill="#6b6f76"/>
+          </g>
+
+          <!-- agarraderas -->
+          <rect x="270" y="140" width="100" height="36" rx="6" fill="#232326" stroke="#57575f" stroke-width="2"/>
+        </svg>
+        <p class="visual__caption">Carga real. Progreso real.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section class="beneficios" id="beneficios">
+    <div class="section__head">
+      <p class="eyebrow">Por qué comprar con nosotros</p>
+      <h2>Equipamiento pensado para durar bajo carga</h2>
+    </div>
+    <div class="beneficios__grid">
+      <div class="card-min">
+        <span class="card-min__icon">◆</span>
+        <h3>Acero de grado industrial</h3>
+        <p>Estructuras y discos fabricados para uso intensivo, no para exhibición.</p>
+      </div>
+      <div class="card-min">
+        <span class="card-min__icon">◆</span>
+        <h3>Envío a todo el país</h3>
+        <p>Coordinamos logística e instalación en gimnasios, boxes y hogares.</p>
+      </div>
+      <div class="card-min">
+        <span class="card-min__icon">◆</span>
+        <h3>Garantía extendida</h3>
+        <p>24 meses de garantía en estructuras y 12 meses en componentes.</p>
+      </div>
+      <div class="card-min">
+        <span class="card-min__icon">◆</span>
+        <h3>Financiamiento</h3>
+        <p>Planes en cuotas para equipar tu gimnasio sin descapitalizarte.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOGO -->
+  <section class="catalogo" id="catalogo">
+    <div class="section__head">
+      <p class="eyebrow">Catálogo</p>
+      <h2>Elegí tu carga</h2>
+    </div>
+
+    <div class="catalogo__grid">
+
+      <article class="producto">
+        <div class="producto__media producto__media--mancuernas" aria-hidden="true">
+          <svg viewBox="0 0 120 60"><rect x="10" y="20" width="14" height="20" rx="4" fill="#ff4d1c"/><rect x="24" y="26" width="72" height="8" rx="4" fill="#6b6f76"/><rect x="96" y="20" width="14" height="20" rx="4" fill="#ff4d1c"/></svg>
+        </div>
+        <h3>Mancuernas hexagonales</h3>
+        <p class="producto__spec">2.5 kg — 50 kg · par</p>
+        <p class="producto__desc">Recubrimiento de goma, base antideslizante, marcado en kg y lb.</p>
+        <p class="producto__precio">Desde <strong>$18.500</strong></p>
+      </article>
+
+      <article class="producto">
+        <div class="producto__media producto__media--barra" aria-hidden="true">
+          <svg viewBox="0 0 120 60"><rect x="4" y="27" width="112" height="6" rx="3" fill="#6b6f76"/><rect x="14" y="18" width="10" height="24" rx="3" fill="#ffcf2b"/><rect x="96" y="18" width="10" height="24" rx="3" fill="#ffcf2b"/></svg>
+        </div>
+        <h3>Barra olímpica 20 kg</h3>
+        <p class="producto__spec">220 cm · rodamientos · 1500 kg de carga</p>
+        <p class="producto__desc">Certificada para levantamiento olímpico y powerlifting.</p>
+        <p class="producto__precio">Desde <strong>$95.000</strong></p>
+      </article>
+
+      <article class="producto">
+        <div class="producto__media producto__media--rack" aria-hidden="true">
+          <svg viewBox="0 0 120 60"><rect x="14" y="6" width="8" height="48" fill="#6b6f76"/><rect x="98" y="6" width="8" height="48" fill="#6b6f76"/><rect x="14" y="22" width="92" height="6" fill="#ff4d1c"/><rect x="14" y="40" width="92" height="6" fill="#ffcf2b"/></svg>
+        </div>
+        <h3>Rack de sentadillas</h3>
+        <p class="producto__spec">Hasta 450 kg · ganchos J-cup incluidos</p>
+        <p class="producto__desc">Estructura de acero calibre 11, anclaje a piso opcional.</p>
+        <p class="producto__precio">Desde <strong>$310.000</strong></p>
+      </article>
+
+      <article class="producto">
+        <div class="producto__media producto__media--banco" aria-hidden="true">
+          <svg viewBox="0 0 120 60"><rect x="20" y="18" width="80" height="14" rx="6" fill="#ffcf2b"/><rect x="28" y="32" width="8" height="20" fill="#6b6f76"/><rect x="84" y="32" width="8" height="20" fill="#6b6f76"/></svg>
+        </div>
+        <h3>Banco multiposición</h3>
+        <p class="producto__spec">7 ángulos · plano a inclinado 85°</p>
+        <p class="producto__desc">Tapizado de alta densidad, base de acero reforzada.</p>
+        <p class="producto__precio">Desde <strong>$76.000</strong></p>
+      </article>
+
+      <article class="producto">
+        <div class="producto__media producto__media--discos" aria-hidden="true">
+          <svg viewBox="0 0 120 60"><circle cx="40" cy="30" r="22" fill="#ff4d1c"/><circle cx="40" cy="30" r="7" fill="#1c1c1e"/><circle cx="80" cy="30" r="16" fill="#6b6f76"/><circle cx="80" cy="30" r="5" fill="#1c1c1e"/></svg>
+        </div>
+        <h3>Discos de goma bumper</h3>
+        <p class="producto__spec">5 kg — 25 kg · agujero olímpico 50 mm</p>
+        <p class="producto__desc">Absorben impacto, ideales para levantamientos desde el piso.</p>
+        <p class="producto__precio">Desde <strong>$21.000</strong></p>
+      </article>
+
+      <article class="producto">
+        <div class="producto__media producto__media--cardio" aria-hidden="true">
+          <svg viewBox="0 0 120 60"><rect x="10" y="34" width="100" height="6" rx="3" fill="#6b6f76"/><path d="M20 34 L35 12 L45 34 L55 20 L65 34 L100 34" stroke="#ff4d1c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Cinta de correr profesional</h3>
+        <p class="producto__spec">3 HP · hasta 150 kg de usuario</p>
+        <p class="producto__desc">Uso comercial, motor silencioso, panel de control integrado.</p>
+        <p class="producto__precio">Desde <strong>$890.000</strong></p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- NUMEROS -->
+  <section class="numeros" id="numeros">
+    <div class="numeros__grid">
+      <div>
+        <span class="numeros__valor">180+</span>
+        <span class="numeros__label">Gimnasios equipados</span>
+      </div>
+      <div>
+        <span class="numeros__valor">12t</span>
+        <span class="numeros__label">De hierro entregado</span>
+      </div>
+      <div>
+        <span class="numeros__valor">24</span>
+        <span class="numeros__label">Meses de garantía</span>
+      </div>
+      <div>
+        <span class="numeros__valor">48h</span>
+        <span class="numeros__label">Tiempo de respuesta</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COTIZAR -->
+  <section class="cotizar" id="cotizar">
+    <div class="cotizar__grid">
+      <div class="cotizar__copy">
+        <p class="eyebrow">Cotización sin compromiso</p>
+        <h2>Contanos qué gimnasio querés construir</h2>
+        <p>Dejanos tus datos y te enviamos una propuesta con equipamiento, precios y tiempos de entrega.</p>
+      </div>
+      <form class="form" id="cotizar-form">
+        <label class="form__field">
+          <span>Nombre</span>
+          <input type="text" name="nombre" required placeholder="Tu nombre">
+        </label>
+        <label class="form__field">
+          <span>Email</span>
+          <input type="email" name="email" required placeholder="tu@email.com">
+        </label>
+        <label class="form__field">
+          <span>¿Qué necesitás equipar?</span>
+          <select name="tipo">
+            <option>Gimnasio comercial</option>
+            <option>Box de crossfit</option>
+            <option>Gimnasio en casa</option>
+            <option>Otro</option>
+          </select>
+        </label>
+        <label class="form__field">
+          <span>Mensaje</span>
+          <textarea name="mensaje" rows="3" placeholder="Contanos qué equipamiento estás buscando"></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary btn--full">Solicitar cotización</button>
+        <p class="form__note" id="form-note" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#top" class="nav__logo">HIERRO<span class="nav__logo-dot">.</span></a>
+      <p>© <span id="year"></span> Hierro Equipamiento. Todos los derechos reservados.</p>
+      <p class="footer__made">Landing page de portafolio, desarrollada por [Tu nombre]</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
